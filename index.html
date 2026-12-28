@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#090914">
+<title>For Arpita ♡</title>
+<style>
+  :root { color-scheme: dark; --bg:#090914; --panel:rgba(22,20,42,.78); --pink:#ff8bb8; --rose:#ffb6d0; --muted:#c5bfd5; }
+  * { box-sizing:border-box; }
+  html { scroll-behavior:smooth; }
+  body { margin:0; min-height:100vh; color:#fff6fb; font-family: ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif; background:radial-gradient(ellipse at 50% 0%,#272044 0%,#111022 38%,var(--bg) 78%); overflow-x:hidden; }
+  #stars, #hearts { position:fixed; inset:0; width:100%; height:100%; pointer-events:none; }
+  #stars { z-index:0; } #hearts { z-index:4; }
+  .moon { position:fixed; top:8vh; right:11vw; width:74px; aspect-ratio:1; border-radius:50%; background:#fff0f7; box-shadow:0 0 28px #ffd9ec88,0 0 90px #b8a5ff30; opacity:.9; }
+  .moon:after { content:""; position:absolute; top:-8px; left:18px; width:72px; height:72px; border-radius:50%; background:#1a1731; }
+  main { position:relative; z-index:1; width:min(760px,92vw); margin:auto; padding:14vh 0 10vh; }
+  .eyebrow { color:var(--rose); text-transform:uppercase; letter-spacing:.24em; font-size:.72rem; text-align:center; }
+  h1 { text-align:center; font-size:clamp(2.7rem,8vw,5.5rem); line-height:1.02; letter-spacing:-.055em; margin:18px 0 20px; font-weight:750; }
+  h1 span { color:var(--pink); text-shadow:0 0 38px #ff7db855; }
+  .intro { max-width:550px; margin:0 auto; text-align:center; color:var(--muted); font-size:clamp(1rem,2.8vw,1.15rem); line-height:1.85; }
+  .scroll-note { text-align:center; color:#9b93b1; font-size:.8rem; margin-top:35px; animation:bob 2s ease-in-out infinite; }
+  .card { margin:68px auto 0; padding:clamp(24px,6vw,48px); background:linear-gradient(145deg,rgba(34,28,57,.83),rgba(16,15,32,.86)); border:1px solid #ffffff17; border-radius:28px; box-shadow:0 24px 90px #0005,inset 0 1px #ffffff0c; backdrop-filter:blur(16px); }
+  .heart-mark { text-align:center; font-size:2rem; color:var(--pink); filter:drop-shadow(0 0 16px #ff8bb866); }
+  h2 { text-align:center; font-size:clamp(1.6rem,5vw,2.25rem); margin:12px 0 24px; letter-spacing:-.03em; }
+  .letter { color:#e4ddec; line-height:1.95; font-size:1.02rem; }
+  .letter p { margin:0 0 16px; }
+  .letter strong { color:#ffd1e3; font-weight:650; }
+  .signature { text-align:right; color:var(--rose); margin-top:25px; font-size:1.08rem; }
+  .actions { display:flex; flex-wrap:wrap; gap:12px; justify-content:center; margin-top:28px; }
+  button { font:inherit; cursor:pointer; border:1px solid #ffb6d055; border-radius:999px; padding:13px 20px; color:#fff5fa; background:#ffffff09; transition:transform .2s,background .2s,border-color .2s; }
+  button:hover { transform:translateY(-2px); background:#ff8bb81a; border-color:#ffb6d0aa; }
+  button.primary { color:#281322; font-weight:700; background:linear-gradient(120deg,#ffc0d8,#ff85b4); border:0; box-shadow:0 8px 28px #ff8bb82a; }
+  .hidden-note { display:none; margin-top:22px; padding:20px; border-radius:18px; background:#ff8bb80d; border:1px solid #ff8bb82b; text-align:center; color:#f5dce8; line-height:1.8; animation:fade .5s ease both; }
+  .hidden-note.show { display:block; }
+  .promise { margin:42px auto 0; text-align:center; color:#a9a0bc; line-height:1.8; font-size:.92rem; }
+  .promise span { color:var(--pink); }
+  footer { position:relative; z-index:1; text-align:center; padding:0 20px 35px; color:#766d8b; font-size:.78rem; }
+  @keyframes bob { 0%,100%{transform:translateY(0)}50%{transform:translateY(6px)} }
+  @keyframes fade { from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:translateY(0)} }
+  @media(max-width:520px){ .moon{width:48px;top:5vh;right:7vw}.moon:after{width:48px;height:48px;left:13px;top:-5px} main{padding-top:15vh}.card{margin-top:48px;border-radius:22px}.letter{font-size:.97rem} }
+  @media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;scroll-behavior:auto!important;transition:none!important}}
+</style>
+</head>
+<body>
+<canvas id="stars" aria-hidden="true"></canvas><canvas id="hearts" aria-hidden="true"></canvas><div class="moon" aria-hidden="true"></div>
+<main>
+  <div class="eyebrow">a little note beneath the same sky</div>
+  <h1>Hey, <span>Arpita</span> ♡</h1>
+  <p class="intro">I think my “goodnight” came out sounding like goodbye.<br>That isn't what I meant, and I don't want you sitting with that feeling.</p>
+  <div class="scroll-note">there's something I want you to know ↓</div>
+
+  <section class="card" aria-labelledby="letter-title">
+    <div class="heart-mark">♡</div>
+    <h2 id="letter-title">Please read this, okay?</h2>
+    <div class="letter">
+      <p>Hey Arpita,</p>
+      <p>When I said “gn,” I meant goodnight—not that I was leaving you, not that I was getting tired of you, and definitely not that you stopped mattering to me.</p>
+      <p>I can understand why it felt that way, though. I should've been clearer instead of assuming you'd know what I meant. <strong>I'm sorry I made you feel like I was leaving.</strong></p>
+      <p>You don't have to guess what I'm thinking or pretend something didn't hurt. You can tell me when something makes you feel unsure, and I'll listen. I want us to understand each other better, even over little things like this.</p>
+      <p>And please remember: a goodnight message isn't me walking away from you. Sometimes it just means the day is ending. <strong>It doesn't mean my care for you ends with it.</strong></p>
+      <p>I'm not asking you to instantly stop feeling upset or to forgive me just because I made a website. I just wanted to explain what I meant and remind you that you matter to me.</p>
+      <p>Next time, I'll try to say it properly—something like, “My dad has came so I'll talk to you when I'm back.” No confusing little “gn” and leaving you to wonder.</p>
+    </div>
+    <div class="signature">— from someone who cares about you ♡</div>
+    <div class="actions">
+      <button class="primary" id="revealBtn">one last little thing ♡</button>
+      <button id="heartsBtn">send a few hearts ✨</button>
+    </div>
+    <div class="hidden-note" id="hiddenNote" role="status">
+      You don't have to earn reassurance by being perfectly chill, and you don't have to hide when you're hurt. I want to be clearer, kinder, and more thoughtful with you. One misunderstanding doesn't have to become a whole distance between us. ♡
+    </div>
+  </section>
+  <p class="promise">No pressure to reply right away.<br><span>Just a little reassurance, from me to you.</span></p>
+</main>
+<footer>made with care, under a midnight sky ♡</footer>
+<script>
+(() => {
+  const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const stars = document.getElementById('stars'), sctx = stars.getContext('2d');
+  const hearts = document.getElementById('hearts'), hctx = hearts.getContext('2d');
+  let dots = [], floaters = [], w = 0, h = 0, raf = 0;
+  function resize() {
+    const dpr = Math.min(window.devicePixelRatio || 1, 2);
+    w = window.innerWidth; h = window.innerHeight;
+    for (const c of [stars, hearts]) { c.width = w*dpr; c.height = h*dpr; c.style.width=w+'px'; c.style.height=h+'px'; }
+    sctx.setTransform(dpr,0,0,dpr,0,0); hctx.setTransform(dpr,0,0,dpr,0,0);
+    dots = Array.from({length:Math.min(150,Math.floor(w*h/7000))},()=>({x:Math.random()*w,y:Math.random()*h,r:Math.random()*1.4+.3,a:Math.random()*.65+.15,p:Math.random()*6.28}));
+    drawStars();
+  }
+  function drawStars() {
+    sctx.clearRect(0,0,w,h);
+    for (const d of dots) { sctx.beginPath(); sctx.fillStyle=`rgba(255,224,240,${d.a*(reduceMotion?1:(.72+.28*Math.sin(Date.now()/1300+d.p)))})`; sctx.arc(d.x,d.y,d.r,0,Math.PI*2); sctx.fill(); }
+  }
+  function tick() {
+    drawStars(); hctx.clearRect(0,0,w,h);
+    floaters = floaters.filter(f=>f.y>-40 && f.life>0);
+    for (const f of floaters) {
+      f.y-=f.speed; f.x+=Math.sin(f.y/24)*.45; f.life-=.006;
+      hctx.save(); hctx.globalAlpha=Math.max(0,f.life); hctx.font=`${f.size}px serif`; hctx.fillStyle=f.color; hctx.fillText('♡',f.x,f.y); hctx.restore();
+    }
+    raf=requestAnimationFrame(tick);
+  }
+  function burst(count=22) {
+    const palette=['#ff8bb8','#ffd2e5','#d6c8ff','#ffffff'];
+    for(let i=0;i<count;i++) floaters.push({x:Math.random()*w,y:h+Math.random()*100,speed:1+Math.random()*2.2,size:14+Math.random()*22,life:.8+Math.random()*.2,color:palette[Math.floor(Math.random()*palette.length)]});
+  }
+  document.getElementById('revealBtn').addEventListener('click',()=>{
+    const note=document.getElementById('hiddenNote'); note.classList.toggle('show');
+    document.getElementById('revealBtn').textContent=note.classList.contains('show')?'read it again whenever ♡':'one last little thing ♡';
+    if(note.classList.contains('show')) burst(30);
+  });
+  document.getElementById('heartsBtn').addEventListener('click',()=>burst(38));
+  window.addEventListener('resize',resize);
+  resize();
+  if(!reduceMotion) tick();
+})();
+</script>
+</body>
+</html>
